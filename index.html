@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>言时 L'Heure Dite｜SOURDINE 弱音制表</title>
+<meta name="description" content="机械三问腕表「言时」，全球七枚，每枚 1,800,000 美元。你可以在这里听它、试它，再把它的价格一件一件拆开。">
+<meta name="theme-color" content="#7a1027">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%237a1027'/%3E%3Cpath d='M25 20A10 10 0 1 1 25 12' fill='none' stroke='%23eef0f1' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23eef0f1'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-_zMmYgQN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-oQvS6Yga.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top" aria-label="SOURDINE 弱音制表，回到顶部"><b>SOURDINE</b><span>弱音制表</span></a>
+  <nav id="nav" aria-label="主导航"><a href="#how">报时原理</a><a href="#tune">调音</a><a href="#light">打磨</a><a href="#price">拆开价格</a></nav>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">菜单</button><a class="btn small" href="#seven">申购</a>
+</header>
+<main id="main">
+
+<section class="hero ruby" id="top" aria-labelledby="h0">
+  <div class="stage"><canvas id="heroWatch" role="img" aria-label="言时腕表正面，指针显示你当地的时间"></canvas><button class="slide" id="slide" aria-label="拨动表侧滑杆，听它报出现在的时间"></button></div>
+  <div class="copy">
+    <h1 id="h0">它没有你的<br>手机准</h1>
+    <p class="lede">「言时」，一块机械三问腕表。全球七枚，每枚 <span class="n">1,800,000</span> 美元。</p>
+    <p class="lede2">拨一下滑杆，它会把现在的时间敲给你听。</p>
+    <div class="acts"><button class="btn" id="ring">听它报时</button><a class="btn line" href="#price">拆开它的价格</a></div>
+    <div class="score" id="heroScore" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="paper hold" aria-labelledby="h1">
+  <div class="wrap two">
+    <div>
+      <h2 id="h1">准，不是<br>它贵的原因</h2>
+      <p>先说清楚：如果你只想知道几点，手机免费，而且更好。</p>
+      <table class="acc"><caption>走时误差</caption><tbody>
+        <tr><th scope="row">联网的手机</th><td>几乎没有</td></tr>
+        <tr><th scope="row">普通石英表</th><td>每月约 15 秒</td></tr>
+        <tr class="me"><th scope="row">言时</th><td>每天约 2 秒</td></tr></tbody></table>
+      <p>贵的是另外几件事。下面有三件可以亲手试，最后你可以把它们一件一件拆掉，看价格怎么掉下来。</p>
+    </div>
+    <div class="turn"><canvas id="turn" role="img" aria-label="腕表的立体视图，可左右拖动"></canvas><label class="rng"><span>拖动，换个角度看</span><input id="turnR" type="range" min="0" max="1000" value="420"></label></div>
+  </div>
+</section>
+
+<section class="paper" id="how" aria-labelledby="h2">
+  <div class="wrap">
+    <div class="head"><h2 id="h2">它看不见时间，<br>它用手摸</h2>
+    <p>表里没有任何零件“知道”几点。时针底下藏着三片边缘像楼梯的凸轮，跟着时间慢慢转。你拨动滑杆，三根探杆就落下去，碰到哪一级台阶，就敲几下。</p></div>
+    <div class="mechrow"><div class="mech" id="mech"></div>
+    <div class="mechctl">
+      <label class="rng"><span>把时间调到 <b class="n" id="mt">12:59</b></span><input id="mr" type="range" min="0" max="719" step="1"></label>
+      <div class="acts"><button class="btn blue" id="mgo">放下探杆</button><button class="btn quiet" data-m="now">现在</button><button class="btn quiet" data-m="60">1:00，最短</button><button class="btn quiet" data-m="59">12:59，最长</button></div>
+      <p class="say" id="msay" aria-live="polite"></p>
+    </div></div>
+    <p class="note">这套机构有 327 个零件，要在不到半毫米的台阶之间分清 12:59 和 1:00。差一级，它就会报错时间，而你在黑暗里不会发现。</p>
+  </div>
+</section>
+
+<figure class="full"><img src="./img/P1.webp" alt="两支黑色抛光的音锤靠在环形音簧旁" loading="lazy" width="1800" height="1050"><figcaption>两支音锤，两根音簧。每根音簧是一条绕机芯一周的钢丝，粗 0.54 毫米。</figcaption></figure>
+
+<section class="paper" id="tune" aria-labelledby="h3">
+  <div class="wrap">
+    <div class="head"><h2 id="h3">锉一下，<br>音就低一点</h2>
+    <p>音簧做出来都偏高，要用锉刀一点点磨到准。金属去掉就装不回来，锉过头，整根作废。你会同时听到两个音，一个是标准音，一个是你手里这根。磨到它们合成一个为止。</p></div>
+    <div class="bench" id="bench">
+      <canvas id="wave" role="img" aria-label="两个音叠在一起的波形，起伏越慢表示越接近"></canvas>
+      <div class="fileArea" id="fileArea" aria-hidden="true"><canvas id="fileC"></canvas></div>
+      <div class="benchctl"><div class="acts"><button class="btn blue" id="fHear">听两个音</button><button class="btn quiet" id="fSoft">轻锉一下</button><button class="btn quiet" id="fHard">重锉一下</button><button class="btn" id="fDone">就停在这里</button></div>
+      <p class="say" id="fSay" aria-live="polite"></p></div>
+    </div>
+    <p class="note">我们的调音师练了 14 年，每做成一对，平均要废掉 31 根。他工作时不看屏幕，只听起伏的快慢。</p>
+  </div>
+</section>
+
+<section class="ink" id="light" aria-labelledby="h4">
+  <div class="wrap">
+    <div class="head"><h2 id="h4">一道光，<br>要走得不断</h2>
+    <p>左右移动，把灯从零件上方推过去。两块夹板尺寸相同，走时也相同。一块花了 86 小时手工倒角和打磨，另一块从机床上取下来就装。</p></div>
+    <div class="relight" id="relight"><figure><canvas id="rh"></canvas><figcaption><b>手工</b>斜边是镜面，光沿着边缘一路滑过去</figcaption></figure><figure><canvas id="rm"></canvas><figcaption><b>机器</b>没有斜边，光落上去就散了</figcaption></figure></div>
+    <label class="rng light"><span>移动灯光</span><input id="rr" type="range" min="0" max="1000" value="260"></label>
+  </div>
+</section>
+
+<figure class="full"><img src="./img/P2.webp" alt="摆轮、擒纵轮和红宝石轴承的特写" loading="lazy" width="1500" height="1100"><figcaption>摆轮每秒摆五次，一年大约一亿五千八百万次。红宝石是轴承，因为它够硬，不是因为它好看。</figcaption></figure>
+
+<section class="price" id="price" aria-labelledby="h5">
+  <div class="wrap pgrid">
+    <div class="pwatch"><canvas id="priceWatch" role="img" aria-label="随价格一起被拆解的腕表"></canvas></div>
+    <div class="ptext">
+      <h2 id="h5">现在，把价格拆开</h2>
+      <p class="money n" id="money" aria-live="off">$1,800,000</p>
+      <div class="pstep" id="pstep" aria-live="polite"></div>
+      <div class="acts"><button class="btn" id="pnext"></button><button class="btn line" id="phear">听这一版</button><button class="link" id="pback">装回上一件</button></div>
+      <ol class="parts" id="parts"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="paper" aria-labelledby="h6">
+  <div class="wrap">
+    <h2 id="h6">四个不买它的理由</h2>
+    <dl class="no">
+      <div><dt>怕水</dt><dd>滑杆需要活动，表壳就不可能完全密封。洗手前请摘下来。</dd></div>
+      <div><dt>要等</dt><dd>一位制表师从头装到尾，装好，拆开，清洗，再装一次。最快 26 个月。</dd></div>
+      <div><dt>要还</dt><dd>每五年送回工坊保养一次，每次四个月。这段时间你没有表戴。</dd></div>
+      <div><dt>不保值</dt><dd>我们不承诺它会涨价。想赚钱，请买别的东西。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="ruby" id="seven" aria-labelledby="h7">
+  <div class="wrap">
+    <div class="head"><h2 id="h7">七枚，七个音</h2>
+    <p>每一枚的音高都不同，做完一枚，这个音就不再使用。已有主人的，我们不再公开播放它的声音。</p></div>
+    <div class="harp" id="harp" role="radiogroup" aria-label="选择一枚"></div>
+    <div id="apply"></div>
+  </div>
+</section>
+</main>
+<footer class="ruby foot"><p>SOURDINE 弱音制表</p><p>虚构品牌，网页设计作品。文中的价格、工时与人物均为虚构，申购内容只保存在这台设备的浏览器里。</p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
